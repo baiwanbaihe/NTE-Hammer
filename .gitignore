@@ -1,0 +1,24 @@
+# Build & distribution outputs
+build/
+dist/
+logs/
+tests/output/
+*.exe
+*.dll
+*.obj
+*.lib
+*.pdb
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+
+# Private model / training datasets & secrets (never commit)
+data/bid-model-v2.json
+data/*.model.json
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.jsonl
+secret.json
+.env

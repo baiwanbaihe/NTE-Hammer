@@ -1,0 +1,1 @@
+{"BaseBid":460000,"BaseBidLow":200000,"BaseBidHigh":710000,"Raises":[8,8,5,5],"PricesWan":[70,70,233,500,1100,1680],"Percents":[133,110,88,60,36,25],"Instruments":"42","HeartBonus":100000,"SellBelow":11000000,"SellLowRed":false,"SellMidRed":false,"SaveScreenshots":false,"ManualTakeover":false,"LegacyPricing":true,"ExitMode":12,"WindowTitle":"异环","PollMs":250,"MaxSessions":0}

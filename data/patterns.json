@@ -1,0 +1,1080 @@
+{
+  "p38349": {
+    "SourceAddress": 38349,
+    "SourceLine": 27042,
+    "Rect": [
+      283,
+      77,
+      1709,
+      98
+    ],
+    "Color": "F5F5F5",
+    "Offsets": "0|-1|-F5F5F5,6|-1|-F5F5F5,-1|0|-F5F5F5,4|0|F5F5F5,6|0|F5F5F5,0|3|F5F5F5,0|5|F5F5F5,5|6|F5F5F5,-2|7|-F5F5F5,-1|7|F5F5F5,1|7|-F5F5F5,5|7|-F5F5F5,-2|10|-F5F5F5,-1|10|F5F5F5,1|11|-F5F5F5",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p38352": {
+    "SourceAddress": 38352,
+    "SourceLine": 27044,
+    "Rect": [
+      283,
+      77,
+      1709,
+      98
+    ],
+    "Color": "F5F5F5",
+    "Offsets": "-1|0|-F5F5F5,6|0|F5F5F5,7|0|-F5F5F5,0|6|F5F5F5,5|6|F5F5F5,5|7|-F5F5F5,-1|11|F5F5F5",
+    "Similarity": 1.0,
+    "Reverse": false
+  },
+  "p42165": {
+    "SourceAddress": 42165,
+    "SourceLine": 29670,
+    "Rect": [
+      1202,
+      18,
+      1422,
+      120
+    ],
+    "Color": "4681D7",
+    "Offsets": "7|0|C3D5F4,11|6|0065CE,4|7|028AE4,0|8|2591E2,14|12|8EA9C8,8|13|76D7F9,3|15|68C9EA",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42182": {
+    "SourceAddress": 42182,
+    "SourceLine": 29681,
+    "Rect": [
+      1124,
+      20,
+      1492,
+      124
+    ],
+    "Color": "6CFFFF",
+    "Offsets": "-1|4|68FFFF,5|4|7FFFFF,0|9|3085D4",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42196": {
+    "SourceAddress": 42196,
+    "SourceLine": 29690,
+    "Rect": [
+      1254,
+      126,
+      1356,
+      192
+    ],
+    "Color": "6CFFFF",
+    "Offsets": "-1|4|68FFFF,5|4|7FFFFF,0|9|3085D4",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42219": {
+    "SourceAddress": 42219,
+    "SourceLine": 29704,
+    "Rect": [
+      225,
+      127,
+      1671,
+      1013
+    ],
+    "Color": "93957F",
+    "Offsets": "27|3|959274,9|10|F9F9EB,13|15|EEF2D6,19|17|E6ECD2,29|19|DEE5CC,6|21|F7F3E2",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42230": {
+    "SourceAddress": 42230,
+    "SourceLine": 29712,
+    "Rect": [
+      1202,
+      18,
+      1422,
+      120
+    ],
+    "Color": "4681D7",
+    "Offsets": "7|0|C3D5F4,11|6|0065CE,4|7|028AE4,0|8|2591E2,14|12|8EA9C8,8|13|76D7F9,3|15|68C9EA",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42255": {
+    "SourceAddress": 42255,
+    "SourceLine": 29733,
+    "Rect": [
+      1202,
+      18,
+      1422,
+      120
+    ],
+    "Color": "4681D7",
+    "Offsets": "7|0|C3D5F4,11|6|0065CE,4|7|028AE4,0|8|2591E2,14|12|8EA9C8,8|13|76D7F9,3|15|68C9EA",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42259": {
+    "SourceAddress": 42259,
+    "SourceLine": 29735,
+    "Rect": [
+      1398,
+      945,
+      1684,
+      1025
+    ],
+    "Color": "2C2C2C",
+    "Offsets": "9|0|2C2C2C,18|0|2C2C2C,0|4|D5D5D5,9|4|D6D6D6,19|4|D8D8D8,-1|9|2C2C2C,19|9|2C2C2C,9|15|D9D9D9,0|19|2C2C2C,15|19|2C2C2C",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p42264": {
+    "SourceAddress": 42264,
+    "SourceLine": 29738,
+    "Rect": [
+      1398,
+      945,
+      1684,
+      1025
+    ],
+    "Color": "2C2C2C",
+    "Offsets": "9|0|2C2C2C,18|0|2C2C2C,0|4|D5D5D5,9|4|D6D6D6,19|4|D8D8D8,-1|9|2C2C2C,19|9|2C2C2C,9|15|D9D9D9,0|19|2C2C2C,15|19|2C2C2C",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p42278": {
+    "SourceAddress": 42278,
+    "SourceLine": 29751,
+    "Rect": [
+      1325,
+      42,
+      1374,
+      77
+    ],
+    "Color": "FFFFFF",
+    "Offsets": "1|0|FFFFFF,1|1|FFFFFF",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42301": {
+    "SourceAddress": 42301,
+    "SourceLine": 29766,
+    "Rect": [
+      1039,
+      573,
+      1063,
+      602
+    ],
+    "Color": "3F3F3F",
+    "Offsets": "6|0|3F3F3F,10|0|3F3F3F,0|4|3F3F3F,5|4|E8E8E8,11|4|E8E8E8,1|8|3F3F3F,6|8|3F3F3F,10|10|3F3F3F,-2|12|E8E8E8,5|12|E8E8E8,10|15|3F3F3F,1|16|3F3F3F,4|18|3F3F3F,-2|19|E8E8E8,12|19|E8E8E8",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42329": {
+    "SourceAddress": 42329,
+    "SourceLine": 29782,
+    "Rect": [
+      1800,
+      47,
+      1870,
+      75
+    ],
+    "Color": "C6C6C3",
+    "Offsets": "7|0|C6C4C3,4|3|C6C3C3,7|7|C6C6C3",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42390": {
+    "SourceAddress": 42390,
+    "SourceLine": 29813,
+    "Rect": [
+      1260,
+      200,
+      1880,
+      832
+    ],
+    "Color": "A29A89",
+    "Offsets": "-36|14|ADAC9D,-27|20|BAB6A1,-2|25|A5A594,35|35|AAA18F,40|43|5F4942,-30|45|404C63,4|50|D7F6FF,9|65|6B584F",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42402": {
+    "SourceAddress": 42402,
+    "SourceLine": 29818,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "403539",
+    "Offsets": "45|10|CFDDE7,-2|17|94D2F7,19|24|B0CEE1,-16|29|483C3E,4|34|9CCEE7",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42414": {
+    "SourceAddress": 42414,
+    "SourceLine": 29823,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "3E3B40",
+    "Offsets": "-43|22|575457,18|27|64453A,35|34|735994,-21|49|848284,5|49|231944",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42426": {
+    "SourceAddress": 42426,
+    "SourceLine": 29828,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "332D32",
+    "Offsets": "21|0|312C31,50|0|312A2D,73|0|2B262B,196|5|301CAB,173|6|96DFFD",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42438": {
+    "SourceAddress": 42438,
+    "SourceLine": 29833,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "FADBCC",
+    "Offsets": "-10|3|220969,9|3|220969,-1|10|FFE8D9,5|11|FDDED1,-15|17|260C73,-3|18|FDB798,2|22|EFC3C6,-7|25|E04E44,12|29|240A6D",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42450": {
+    "SourceAddress": 42450,
+    "SourceLine": 29838,
+    "Rect": [
+      1260,
+      200,
+      1880,
+      832
+    ],
+    "Color": "1979EA",
+    "Offsets": "7|8|1057C2,-11|10|DEE5E4,-20|13|240A6D,-19|23|3131BF,-23|29|DCDEDC,-24|37|30108C,0|40|220969",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42456": {
+    "SourceAddress": 42456,
+    "SourceLine": 29840,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "9E5A80",
+    "Offsets": "27|0|E3AFD3,26|6|A16694,2|12|F6E1CD,13|14|E9C2AD",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42468": {
+    "SourceAddress": 42468,
+    "SourceLine": 29847,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "EFFF00",
+    "Offsets": "30|0|FF0052,16|1|F7FB1D,21|3|CA04F6,-13|18|FF5001",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42480": {
+    "SourceAddress": 42480,
+    "SourceLine": 29852,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "845ECE",
+    "Offsets": "53|6|C3B1F7,22|47|B58EDC,50|52|A57ED6,50|53|A47CD5,97|65|9C68BB,100|126|9B4DBA",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42492": {
+    "SourceAddress": 42492,
+    "SourceLine": 29857,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "DE9A9C",
+    "Offsets": "12|42|FFFFBD,82|44|AD6531,80|97|2A39FA,-1|108|202DFF,26|130|1713F0",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42504": {
+    "SourceAddress": 42504,
+    "SourceLine": 29862,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "220969",
+    "Offsets": "6|5|373850,27|7|262323,39|7|98773A,15|11|211D1E,-11|16|B8EDFF",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42516": {
+    "SourceAddress": 42516,
+    "SourceLine": 29867,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "7BDBF8",
+    "Offsets": "1|7|208DDD,-7|11|3CADD9,7|13|85C2D0,3|32|492437,-8|34|622B1F",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42528": {
+    "SourceAddress": 42528,
+    "SourceLine": 29872,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "30108C",
+    "Offsets": "-24|7|B7F7FB,-3|7|B0FCFF,-25|22|2E89B5,1|25|1F578E,-26|35|260C73",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42540": {
+    "SourceAddress": 42540,
+    "SourceLine": 29877,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "80AAC8",
+    "Offsets": "11|10|A1F3F7,-18|21|BDB739,34|45|478DE1,-22|79|262C2C,-39|102|327ABD",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42552": {
+    "SourceAddress": 42552,
+    "SourceLine": 29882,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "453532",
+    "Offsets": "-17|17|68564D,58|25|5A4542,-9|82|4F3E3C,33|91|312323,-5|104|FFFEFD",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42564": {
+    "SourceAddress": 42564,
+    "SourceLine": 29887,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "2C4D8C",
+    "Offsets": "27|21|FFFFFF,14|33|FFFFFF,35|71|10234F,19|82|76B7D0,19|99|7DE1F1",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42576": {
+    "SourceAddress": 42576,
+    "SourceLine": 29892,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "012EBD",
+    "Offsets": "8|4|FFDCA5,15|6|1E04D1,11|17|FFD794,13|30|F7DF94,15|43|F8DE9E",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42588": {
+    "SourceAddress": 42588,
+    "SourceLine": 29897,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "FFFFFF",
+    "Offsets": "-1|14|F0E0D3,7|29|EFE0A5,12|38|7C2001,4|49|E5C377,-7|57|C6A247",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42600": {
+    "SourceAddress": 42600,
+    "SourceLine": 29902,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "3DCBF2",
+    "Offsets": "0|1|3CCCF2,42|3|2F78DD,2|16|40D3F6,32|33|5CA4DF,3|92|6537B5",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42612": {
+    "SourceAddress": 42612,
+    "SourceLine": 29907,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "438AD3",
+    "Offsets": "-38|38|335BAF,-30|39|436ABD,-17|57|395DB5,-46|59|294091,7|62|C5BCC5",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42624": {
+    "SourceAddress": 42624,
+    "SourceLine": 29912,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "FFDF98",
+    "Offsets": "21|1|D4905C,10|11|FFAE59,32|51|EBD87E,4|55|95B6CD,13|65|606877",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42636": {
+    "SourceAddress": 42636,
+    "SourceLine": 29917,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "D9EDC5",
+    "Offsets": "5|6|C8EE8F,29|6|C5E5A3,-4|9|88B849,26|18|97CC49,18|22|8BB761",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42648": {
+    "SourceAddress": 42648,
+    "SourceLine": 29922,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "7391B5",
+    "Offsets": "31|23|7387DD,-4|37|6BB42B,18|43|D1BAEF,-14|49|51BBE8,10|53|7D8DF7",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42660": {
+    "SourceAddress": 42660,
+    "SourceLine": 29927,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "7BEFEF",
+    "Offsets": "-13|20|5AE3E7,4|22|E78B75,41|31|50CDCC,29|41|B1A8A5,16|44|A74D42",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42672": {
+    "SourceAddress": 42672,
+    "SourceLine": 29932,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "77F1AF",
+    "Offsets": "3|14|2BB956,3|30|269D3C,0|75|4A7125,12|76|526921,7|91|525E1E",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42684": {
+    "SourceAddress": 42684,
+    "SourceLine": 29937,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "FFFFFF",
+    "Offsets": "72|0|FFFFFF,73|10|171464,-12|17|4D45C0,89|26|5A5552,-12|53|4F4EB3",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42696": {
+    "SourceAddress": 42696,
+    "SourceLine": 29942,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "39A9F7",
+    "Offsets": "5|6|2762CE,5|7|04299B,-13|13|A9F8FD,-5|17|2BB5F7,9|18|00D7AA",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42708": {
+    "SourceAddress": 42708,
+    "SourceLine": 29947,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "AA477C",
+    "Offsets": "-9|9|220969,1|13|FBA4D6,10|23|F2C6E8,-14|26|2C0E82,6|33|FFFFFF,14|42|FDBFF5,24|44|37149D",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42720": {
+    "SourceAddress": 42720,
+    "SourceLine": 29952,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "82D8FF",
+    "Offsets": "29|2|26BA71,-19|8|2147F8,43|13|0F81F6,-5|19|63D1C7,30|22|C2EFFE",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p42732": {
+    "SourceAddress": 42732,
+    "SourceLine": 29957,
+    "Rect": [
+      1262,
+      264,
+      1828,
+      832
+    ],
+    "Color": "0D1013",
+    "Offsets": "0|70|020405,-1|132|030305,-1|191|030408,-1|247|030408,-1|303|040406,-3|358|05080D,-1|418|0A0F15,-3|466|0C0C0E,-3|507|090B0D",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42771": {
+    "SourceAddress": 42771,
+    "SourceLine": 29983,
+    "Rect": [
+      1336,
+      597,
+      1439,
+      641
+    ],
+    "Color": "E4E1E1",
+    "Offsets": "40|0|E4E1E1,25|1|E2E0E0,41|6|DCDADA,24|8|D9D7D7,4|9|D8D6D6,15|9|D8D6D6,-2|15|D0CECE,23|16|CECCCC",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p42776": {
+    "SourceAddress": 42776,
+    "SourceLine": 29986,
+    "Rect": [
+      1336,
+      597,
+      1439,
+      641
+    ],
+    "Color": "E4E1E1",
+    "Offsets": "40|0|E4E1E1,25|1|E2E0E0,41|6|DCDADA,24|8|D9D7D7,4|9|D8D6D6,15|9|D8D6D6,-2|15|D0CECE,23|16|CECCCC",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p42787": {
+    "SourceAddress": 42787,
+    "SourceLine": 29993,
+    "Rect": [
+      1336,
+      597,
+      1439,
+      641
+    ],
+    "Color": "E4E1E1",
+    "Offsets": "26|0|E4E1E1,40|1|E2E0E0,5|4|DEDCDC,32|5|DDDBDB,15|10|D6D4D4,24|11|D5D3D3,38|11|D5D3D3,3|14|D1CFCF,31|14|D1CFCF,8|15|D0CECE",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p42793": {
+    "SourceAddress": 42793,
+    "SourceLine": 29997,
+    "Rect": [
+      1336,
+      597,
+      1439,
+      641
+    ],
+    "Color": "E4E1E1",
+    "Offsets": "26|0|E4E1E1,40|1|E2E0E0,5|4|DEDCDC,32|5|DDDBDB,15|10|D6D4D4,24|11|D5D3D3,38|11|D5D3D3,3|14|D1CFCF,31|14|D1CFCF,8|15|D0CECE",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p42812": {
+    "SourceAddress": 42812,
+    "SourceLine": 30008,
+    "Rect": [
+      636,
+      931,
+      818,
+      989
+    ],
+    "Color": "D0D0D0",
+    "Offsets": "12|0|D0D0D0,38|2|2C2C2C,13|3|2C2C2C,-3|4|2C2C2C,63|4|2C2C2C,87|7|2C2C2C,-1|8|D8D8D8,13|9|D2D2D2",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p42839": {
+    "SourceAddress": 42839,
+    "SourceLine": 30028,
+    "Rect": [
+      300,
+      50,
+      1624,
+      868
+    ],
+    "Color": "080C08",
+    "Offsets": "9|1|101010,20|1|6B6D6B,24|1|080C08,5|5|F7F7F7,23|11|4A45EF,3|14|5A51F7",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42845": {
+    "SourceAddress": 42845,
+    "SourceLine": 30034,
+    "Rect": [
+      1383,
+      986,
+      1473,
+      1039
+    ],
+    "Color": "2C2C2C",
+    "Offsets": "29|0|2C2C2C,44|2|2C2C2C,3|3|C9C9C9,12|3|2C2C2C,17|7|2C2C2C,30|8|2C2C2C,37|8|2C2C2C,4|11|2C2C2C,40|12|D9D9D9,0|18|2C2C2C,28|18|2C2C2C,13|19|D5D5D5,46|20|2C2C2C",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p42886": {
+    "SourceAddress": 42886,
+    "SourceLine": 30054,
+    "Rect": [
+      1238,
+      486,
+      1299,
+      587
+    ],
+    "Color": "C8CBCA",
+    "Offsets": "0|6|CCCFCC,0|12|CCCECF,0|16|CFD3D2",
+    "Similarity": 0.6,
+    "Reverse": false
+  },
+  "p42905": {
+    "SourceAddress": 42905,
+    "SourceLine": 30064,
+    "Rect": [
+      1644,
+      812,
+      1781,
+      946
+    ],
+    "Color": "BBBBBB",
+    "Offsets": "-22|2|B5B6B5,1|10|A5A6A5,-24|16|9A9A9A,-3|17|979797",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p42923": {
+    "SourceAddress": 42923,
+    "SourceLine": 30073,
+    "Rect": [
+      1238,
+      486,
+      1299,
+      587
+    ],
+    "Color": "C8CBCA",
+    "Offsets": "0|6|CCCFCC,0|12|CCCECF,0|16|CFD3D2",
+    "Similarity": 0.6,
+    "Reverse": false
+  },
+  "p42949": {
+    "SourceAddress": 42949,
+    "SourceLine": 30087,
+    "Rect": [
+      1260,
+      200,
+      1880,
+      832
+    ],
+    "Color": "1979EA",
+    "Offsets": "7|8|1057C2,-11|10|DEE5E4,-20|13|240A6D,-19|23|3131BF,-23|29|DCDEDC,-24|37|30108C,0|40|220969",
+    "Similarity": 0.92,
+    "Reverse": false
+  },
+  "p42982": {
+    "SourceAddress": 42982,
+    "SourceLine": 30111,
+    "Rect": [
+      1696,
+      983,
+      1775,
+      1028
+    ],
+    "Color": "2C2C2C",
+    "Offsets": "-39|1|2C2C2C,-26|2|D3D3D3,-35|3|D4D4D4,-21|3|323232,0|5|D3D3D3,5|5|2C2C2C,-12|7|2C2C2C,-26|13|D2D2D2,-3|13|2C2C2C,-35|14|D7D7D7,-21|18|2C2C2C,4|18|2C2C2C,-30|19|2C2C2C",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p43055": {
+    "SourceAddress": 43055,
+    "SourceLine": 30147,
+    "Rect": [
+      923,
+      936,
+      1028,
+      968
+    ],
+    "Color": "CECECE",
+    "Offsets": "-14|1|CECECE,17|2|CECECE,59|2|CECECE,34|3|-CECECE,17|4|-CECECE,29|5|CECECE,38|5|CECECE,58|5|-CECECE,53|6|-CECECE,6|7|CECECE,-11|9|CECECE,16|9|-CECECE,49|9|CECECE,35|11|-CECECE,-8|14|CECECE",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p43074": {
+    "SourceAddress": 43074,
+    "SourceLine": 30153,
+    "Rect": [
+      1590,
+      139,
+      1824,
+      159
+    ],
+    "Color": "4FA2FF",
+    "Offsets": "1|0|4FA2FF",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p43224": {
+    "SourceAddress": 43224,
+    "SourceLine": 30229,
+    "Rect": [
+      283,
+      77,
+      1709,
+      98
+    ],
+    "Color": "F5F5F5",
+    "Offsets": "-1|0|-F5F5F5,6|0|F5F5F5,7|0|-F5F5F5,0|6|F5F5F5,5|6|F5F5F5,5|7|-F5F5F5,-1|11|F5F5F5",
+    "Similarity": 1.0,
+    "Reverse": false
+  },
+  "p43229": {
+    "SourceAddress": 43229,
+    "SourceLine": 30233,
+    "Rect": [
+      1398,
+      945,
+      1684,
+      1025
+    ],
+    "Color": "2C2C2C",
+    "Offsets": "9|0|2C2C2C,18|0|2C2C2C,0|4|D5D5D5,9|4|D6D6D6,19|4|D8D8D8,-1|9|2C2C2C,19|9|2C2C2C,9|15|D9D9D9,0|19|2C2C2C,15|19|2C2C2C",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43264": {
+    "SourceAddress": 43264,
+    "SourceLine": 30254,
+    "Rect": [
+      1315,
+      210,
+      1887,
+      778
+    ],
+    "Color": "5E5E5E",
+    "Offsets": "3|4|525252,0|8|5E5E5E,3|12|525252",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43269": {
+    "SourceAddress": 43269,
+    "SourceLine": 30256,
+    "Rect": [
+      1315,
+      210,
+      1887,
+      778
+    ],
+    "Color": "5033C1",
+    "Offsets": "3|5|37149D,0|9|4E2FBF,3|13|37149D",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43274": {
+    "SourceAddress": 43274,
+    "SourceLine": 30258,
+    "Rect": [
+      1315,
+      210,
+      1887,
+      778
+    ],
+    "Color": "407EB8",
+    "Offsets": "2|3|316A9C,0|7|407DB7,3|10|2E6494",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43279": {
+    "SourceAddress": 43279,
+    "SourceLine": 30260,
+    "Rect": [
+      1315,
+      210,
+      1887,
+      778
+    ],
+    "Color": "9D4088",
+    "Offsets": "2|5|863073,0|8|983B83,3|12|7E2D6D",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43284": {
+    "SourceAddress": 43284,
+    "SourceLine": 30262,
+    "Rect": [
+      1315,
+      210,
+      1887,
+      778
+    ],
+    "Color": "A8792C",
+    "Offsets": "3|4|865E16,0|8|A7782A,4|11|7E5814",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43289": {
+    "SourceAddress": 43289,
+    "SourceLine": 30264,
+    "Rect": [
+      1315,
+      210,
+      1887,
+      778
+    ],
+    "Color": "1C8345",
+    "Offsets": "3|6|166F3A,0|11|1C8345,3|16|166F3A",
+    "Similarity": 0.7,
+    "Reverse": false
+  },
+  "p43416": {
+    "SourceAddress": 43416,
+    "SourceLine": 30337,
+    "Rect": [
+      1260,
+      200,
+      1880,
+      832
+    ],
+    "Color": "260C73",
+    "Offsets": "16|1|FFFFFF,27|4|FFFB7C,4|6|FFFFFF,22|10|FF5C12,12|12|FFCBBD,22|15|FFFF8E,2|19|220A69,29|20|220969",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p43428": {
+    "SourceAddress": 43428,
+    "SourceLine": 30343,
+    "Rect": [
+      1260,
+      200,
+      1880,
+      832
+    ],
+    "Color": "F6FEFF",
+    "Offsets": "27|2|F1FF6E,44|5|E1FA58,65|6|728128,28|23|ADBA39,13|31|B5BE42,71|36|F7FFFF,64|46|220969,11|56|599CF8,43|61|424DDE",
+    "Similarity": 0.96,
+    "Reverse": false
+  },
+  "p43440": {
+    "SourceAddress": 43440,
+    "SourceLine": 30350,
+    "Rect": [
+      1260,
+      200,
+      1880,
+      832
+    ],
+    "Color": "1979EA",
+    "Offsets": "7|8|1057C2,-11|10|DEE5E4,-20|13|240A6D,-19|23|3131BF,-23|29|DCDEDC,-24|37|30108C,0|40|220969",
+    "Similarity": 0.92,
+    "Reverse": false
+  },
+  "p43487": {
+    "SourceAddress": 43487,
+    "SourceLine": 30381,
+    "Rect": [
+      1239,
+      789,
+      1392,
+      853
+    ],
+    "Color": "798A5D",
+    "Offsets": "0|1|798A5D,1|1|798A5D",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p43494": {
+    "SourceAddress": 43494,
+    "SourceLine": 30386,
+    "Rect": [
+      1239,
+      789,
+      1392,
+      853
+    ],
+    "Color": "8A4376",
+    "Offsets": "0|1|8A4376,1|1|8A4376",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p43501": {
+    "SourceAddress": 43501,
+    "SourceLine": 30391,
+    "Rect": [
+      1239,
+      789,
+      1392,
+      853
+    ],
+    "Color": "323DA7",
+    "Offsets": "0|1|323DA7,1|1|323DA7",
+    "Similarity": 0.8,
+    "Reverse": false
+  },
+  "p43563": {
+    "SourceAddress": 43563,
+    "SourceLine": 30431,
+    "Rect": [
+      283,
+      77,
+      1709,
+      98
+    ],
+    "Color": "F5F5F5",
+    "Offsets": "-1|0|-F5F5F5,6|0|F5F5F5,7|0|-F5F5F5,0|6|F5F5F5,5|6|F5F5F5,5|7|-F5F5F5,-1|11|F5F5F5",
+    "Similarity": 1.0,
+    "Reverse": false
+  },
+  "p43568": {
+    "SourceAddress": 43568,
+    "SourceLine": 30434,
+    "Rect": [
+      283,
+      77,
+      1709,
+      98
+    ],
+    "Color": "F5F5F5",
+    "Offsets": "-1|0|-F5F5F5,6|0|F5F5F5,7|0|-F5F5F5,0|6|F5F5F5,5|6|F5F5F5,5|7|-F5F5F5,-1|11|F5F5F5",
+    "Similarity": 1.0,
+    "Reverse": false
+  },
+  "p43578": {
+    "SourceAddress": 43578,
+    "SourceLine": 30442,
+    "Rect": [
+      1080,
+      518,
+      1125,
+      546
+    ],
+    "Color": "FFFFFF",
+    "Offsets": "1|0|FFFFFF,1|1|FFFFFF",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "estimate_left": {
+    "SourceAddress": 43074,
+    "SourceLine": 30153,
+    "Rect": [
+      1590,
+      139,
+      1824,
+      159
+    ],
+    "Color": "4FA2FF",
+    "Offsets": "1|0|4FA2FF",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p1437": {
+    "SourceAddress": 1437,
+    "SourceLine": 487,
+    "Rect": [
+      780,
+      610,
+      1125,
+      660
+    ],
+    "Color": "889699",
+    "Offsets": "21|0|889699,41|0|889699,61|0|889699,82|0|889699,102|0|889699,123|0|889699,143|0|889699",
+    "Similarity": 0.9,
+    "Reverse": false
+  },
+  "p1469": {
+    "SourceAddress": 1469,
+    "SourceLine": 506,
+    "Rect": [
+      0,
+      0,
+      104,
+      118
+    ],
+    "Color": "18A9EC",
+    "Offsets": "1|0|18A9EC,3|0|18A9EC,1|2|18A9EC,3|2|18A9EC,4|3|18A9EC",
+    "Similarity": 0.9,
+    "Reverse": false
+  }
+}

@@ -1,0 +1,1 @@
+{"Unit":10000,"Rules":[{"Pattern":"0000","Weight":1},{"Pattern":"0520","Weight":1},{"Pattern":"{d}{d}{d}{d}","Weight":1},{"Pattern":"6666","Weight":1}]}
