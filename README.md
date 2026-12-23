@@ -1,13 +1,13 @@
 # 即刻落槌 · NTE-Hammer
 
 > 面向《异环（Neverness To Everness / NTE）》**真珠场**的极简桌面自动竞拍客户端。  
-> 单文件 `1.3 MB` · 原生 x64 C++ 推理核心（BidModelV2）· 全局 `F10` 开始 / `F12` 急停 · 零额外运行库依赖。
+> 原生 x64 单文件客户端 · 全局 `F10` 开始 / `F12` 急停 · 最新版本、文件大小及更新内容以 [Releases](https://github.com/baiwanbaihe/NTE-Hammer/releases/latest) 为准。
 
 ---
 
 ## 快速下载与使用（普通用户）
 
-直接前往右侧 **[Releases](https://github.com/baiwanbaihe/NTE-Hammer/releases/latest)** 下载最新版 `即刻落槌_v2.0.1.exe`（绿色单文件，双击即用，无需安装 Python 或其他依赖）。
+前往 **[GitHub Releases · 最新发行版](https://github.com/baiwanbaihe/NTE-Hammer/releases/latest)**，展开 **Assets**，下载 Windows 单文件 `.exe`（不要下载 `Source code` 源码压缩包）。绿色免安装，双击即用，无需安装 Python；具体文件名、大小与版本更新内容以发行版页面为准。
 
 ### 运行要求
 - Windows 10 / 11（64 位）
@@ -25,7 +25,9 @@
 
 ---
 
-## 核心特性（v2.0.1）
+## 核心特性与技术指标（历史版本 v2.0.1）
+
+以下为 v2.0.1 的功能记录与历史测试结果，不代表当前发行版的模型架构或实测性能。最新版改动见 [Releases](https://github.com/baiwanbaihe/NTE-Hammer/releases/latest)。
 
 - **原生 x64 C++ 推理引擎（BidModelV2）**：采用近邻匹配与联合情景采样、天黑（仅名次）模式安全保护以及第 5 轮统一风险上限门控，历史回放验证第 5 轮亏损降低 42.44%，Python / C# / C++ 三端 8,286 样本 100% 零差异对齐。
 - **高可靠视觉与输入校验**：数字键盘报价逐位输入并回读核验完整金额，揭价采集轮询提速至 100ms 并支持单帧闪烁容错；可恢复异常自动修正重试，连续 3 次失败安全停止。
@@ -50,7 +52,9 @@ NTE-Hammer/
 
 ---
 
-## 从源码构建（开发者）
+## 从公开源码构建（开发者）
+
+以下说明对应本仓库公开源码，不保证能复现最新发行版的 EXE；普通用户请直接下载发行版。
 
 前置环境：Windows x64、Visual Studio 2022（含 x64 C++ 工具链）、.NET Framework 4.x `csc.exe`、Python 3.10+。
 
